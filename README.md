@@ -32,5 +32,5 @@ Dataset link:https://www.kaggle.com/datasets/uciml/human-activity-recognition-wi
 ## Instructions
 1. Download the dataset from Kaggle using the link above.  
 2. Place `train.csv` and `test.csv` in the project folder.  
-3. Open the Jupyter notebooks to run the analysis and model training steps.  
-4. Follow QL3 script for demonstration or viva preparation.
+3. Open the Jupyter notebooks to run the analysis and model training steps.
+
