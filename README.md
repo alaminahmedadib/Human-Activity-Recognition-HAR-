@@ -21,8 +21,7 @@ Dataset link:https://www.kaggle.com/datasets/uciml/human-activity-recognition-wi
 
 ## Project Structure
 - `QL1_Data_Preparation_EDA.ipynb` → Data loading, pre-processing, and exploratory analysis  
-- `QL2_Model_Training_Evaluation.ipynb` → Random Forest and Neural Network training, performance evaluation  
-- `QL3_Viva_Voce_Presentation.pdf` → Script/notes for demonstration  
+- `QL2_Model_Training_Evaluation.ipynb` → Random Forest and Neural Network training, performance evaluation    
 - `README.md` → Project overview and dataset link
 
 ## Requirements
@@ -33,4 +32,5 @@ Dataset link:https://www.kaggle.com/datasets/uciml/human-activity-recognition-wi
 1. Download the dataset from Kaggle using the link above.  
 2. Place `train.csv` and `test.csv` in the project folder.  
 3. Open the Jupyter notebooks to run the analysis and model training steps.
+
 
